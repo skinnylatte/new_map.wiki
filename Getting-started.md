@@ -20,3 +20,11 @@ Type `control /name Microsoft.System` into the Run prompt or into Command Prompt
 This screen will pop up, and will tell you if you've got a 32 bit or 64 bit computer.
 
 Most people will do fine just clicking 64 bit, though.
+
+Open PowerShell or Command Prompt and type: `node -v`. If you see something like v14.16.0, this means Node has been successfully installed.
+
+### Install Yarn
+
+After you have installed NodeJS, you may now install Yarn.
+
+The best way to do this is to use the installer. Click [this link](https://classic.yarnpkg.com/latest.msi) to download the official Yarn Windows installer.

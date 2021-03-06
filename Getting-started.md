@@ -4,6 +4,10 @@ The following steps will help you install NodeJS, Yarn and other web tools in a 
 
 Install these in order.
 
+# Install Git
+
+Browse to [this webpage](https://git-scm.com/download/win) to install Git.
+
 ### Install NodeJS
 
 * Visit the [NodeJS downloads page](https://nodejs.org/en/download/)

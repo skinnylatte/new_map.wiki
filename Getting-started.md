@@ -1,6 +1,6 @@
 The following steps will help you install NodeJS, Yarn and other web tools in a manner that assumes you prefer graphical user interfaces over the command line, that you run Windows 10, and that you don't feel strongly about customizing your development environment, i.e. you want to get things set up so that you are able to run the code and follow along on this class.
 
-## Installing everything using graphical installers
+## Installing everything using graphical installers.
 
 Install these in order.
 

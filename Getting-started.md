@@ -28,3 +28,17 @@ Open PowerShell or Command Prompt and type: `node -v`. If you see something like
 After you have installed NodeJS, you may now install Yarn.
 
 The best way to do this is to use the installer. Click [this link](https://classic.yarnpkg.com/latest.msi) to download the official Yarn Windows installer.
+
+
+## Fork the GitHub repo.
+
+1. Go to Rob's [Github repo](https://github.com/robgaston/new_map) for this class
+2. Click Fork 
+3. Click on your username
+4. It should copy the same contents of Rob's repo but with your name on it
+
+![Screenshot of fork repo](https://p72.p4.n0.cdn.getcloudapp.com/items/RBu4bZ9d/3cb58b88-58a6-4359-8646-872a1f2c8bd2.png?source=viewer&v=d81a03278c2297b23f44e8b72e6736a5)
+*Click Fork to fork the repo*
+
+![Screenshot of repo that has been forked](https://p72.p4.n0.cdn.getcloudapp.com/items/z8uP9Q42/c3580f6a-c789-4a2e-971f-471342c6f941.png?source=viewer&v=d6edac6bf48c81e7940c0b8de3a81c0a)
+*This shows that you successfully forked the repo*

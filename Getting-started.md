@@ -42,3 +42,9 @@ The best way to do this is to use the installer. Click [this link](https://class
 
 ![Screenshot of repo that has been forked](https://p72.p4.n0.cdn.getcloudapp.com/items/z8uP9Q42/c3580f6a-c789-4a2e-971f-471342c6f941.png?source=viewer&v=d6edac6bf48c81e7940c0b8de3a81c0a)
 *This shows that you successfully forked the repo*
+
+## Get a Mapbox API key.
+
+Once you have created a Mapbox account (and verified your email) you should see a Default Access token. Click the clipboard icon to copy it.
+
+![Screenshot of Mapbox public token](https://p72.p4.n0.cdn.getcloudapp.com/items/nOul4blL/6b82e477-c5e5-4fe6-833b-2dff1b814be4.jpeg?source=viewer&v=0bac0caae792859ad3a1cfe5ee95e968) 

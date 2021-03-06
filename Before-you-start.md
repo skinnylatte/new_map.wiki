@@ -1,7 +1,7 @@
-Required:
+These steps are highly recommended *before class*:
 
 * Windows 10
-   * Highly recommended to run all Windows upgrades before class
+   * Upgrade Windows 
 * Github.com account
    * Set up an account at github.com
 * Mapbox account

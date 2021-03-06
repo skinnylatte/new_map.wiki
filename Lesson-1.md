@@ -8,3 +8,7 @@ This page will help you get everything setup for the first lesson. This assumes 
 6. Browse to http://localhost:8080 on your computer
 
 You will see a page with a map, if this worked!
+
+### Customize map style.
+
+### Other lesson headers here.
